@@ -1,0 +1,62 @@
+<a href="https://heitorfmelo.github.io"><img src="./assets/banner.svg" alt="E-mails do GLPI" width="100%"></a>
+
+# ✉️ Telas e E-mails do GLPI · Central de Chamados
+
+![Case](https://img.shields.io/badge/Case_de_sucesso-22ff88?style=for-the-badge&labelColor=0a0720)
+![HTML](https://img.shields.io/badge/HTML_de_e--mail-E34F26?logo=html5&logoColor=white&style=for-the-badge&labelColor=0a0720)
+![Python](https://img.shields.io/badge/Gerador-Python-3776AB?logo=python&logoColor=white&style=for-the-badge&labelColor=0a0720)
+
+> **Repositório vitrine.** Case de sucesso desenvolvido para uma emissora de TV de Aracaju. Os modelos são mantidos em ambiente privado.
+
+---
+
+## 🎯 Antes e depois
+
+| | |
+|---|---|
+| **Antes** | Os avisos do GLPI chegavam em texto cru, confusos para quem abriu o chamado, e cada técnico explicava o próximo passo de um jeito. |
+| **Depois** | **Sete e-mails** com a marca da empresa, do chamado aberto à pesquisa de satisfação, cada um dizendo o que aconteceu e com **um único botão** para a próxima ação. |
+
+---
+
+## 📬 Os sete modelos
+
+| # | E-mail | Próxima ação |
+|:-:|---|---|
+| 1 | Chamado aberto | Acompanhar o chamado |
+| 2 | Novo acompanhamento, com histórico | Responder |
+| 3 | Você foi adicionado como observador | Ver o chamado |
+| 4 | Técnico atribuído | Falar com o técnico |
+| 5 | Solução para aprovar | Aprovar ou recusar |
+| 6 | Chamado encerrado | Reabrir, se preciso |
+| 7 | Pesquisa de satisfação | Avaliar o atendimento |
+
+---
+
+## ⚙️ Destaques
+
+* **Abrem certo no Outlook, no Gmail e no celular** (tabelas e estilos inline, do jeito que os clientes de e-mail exigem).
+* **Telas pensadas para acessibilidade** e leitura no celular.
+* **Gerador em Python** que aplica logo, cores e contatos de outro cliente, com prévia para aprovar antes de instalar.
+
+---
+
+## 🛠️ Stack
+
+`HTML de e-mail` • `CSS inline` • `Python` • `JSON` • `GLPI`
+
+---
+
+<div align="center">
+
+### 💬 Sua central de chamados ainda manda e-mail em texto cru?
+
+Eu deixo a comunicação da sua TI com a cara da empresa.
+
+<a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor%21%20Vi%20o%20E-mails%20do%20GLPI%20no%20GitHub%20e%20quero%20saber%20mais."><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
+<a href="https://heitorfmelo.github.io"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
+<a href="https://github.com/heitorfmelo"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/github.svg" alt="Todos os produtos" height="56"></a>
+
+<sub>© Nexora Team · Heitor Freitas Melo · Case apresentado com dados fictícios. Repositório vitrine: o código-fonte não é público.</sub>
+
+</div>
