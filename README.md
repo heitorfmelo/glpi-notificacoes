@@ -10,6 +10,17 @@
 
 ---
 
+## 📸 Telas
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_1.jpg" alt="Chamado aberto: confirma o pedido e mostra o que foi descrito" width="100%"><br><sub>Chamado aberto: confirma o pedido e mostra o que foi descrito</sub></td><td width="50%" valign="top"><img src="docs/telas/glpi_2.jpg" alt="Acompanhamento: histórico do que o técnico fez" width="100%"><br><sub>Acompanhamento: histórico do que o técnico fez</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_3.jpg" alt="Observador: avisa quem foi incluído para acompanhar" width="100%"><br><sub>Observador: avisa quem foi incluído para acompanhar</sub></td><td width="50%" valign="top"><img src="docs/telas/glpi_4.jpg" alt="Técnico atribuído: quem cuida do chamado e quando" width="100%"><br><sub>Técnico atribuído: quem cuida do chamado e quando</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_5.jpg" alt="Solução registrada: botão para aprovar ou recusar" width="100%"><br><sub>Solução registrada: botão para aprovar ou recusar</sub></td><td width="50%" valign="top"><img src="docs/telas/glpi_6.jpg" alt="Encerramento: resumo completo do atendimento" width="100%"><br><sub>Encerramento: resumo completo do atendimento</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_7.jpg" alt="Pesquisa de satisfação em um clique" width="100%"><br><sub>Pesquisa de satisfação em um clique</sub></td></tr>
+</table>
+
+---
+
 ## 🎯 Antes e depois
 
 | | |
@@ -47,6 +58,12 @@
 
 ---
 
+## ✅ Qualidade
+
+**50 testes automatizados**, revisados em dezembro de 2026. Cada modelo é gerado e conferido, e configurações que quebrariam ou injetariam código no e-mail são barradas.
+
+---
+
 <div align="center">
 
 ### 💬 Sua central de chamados ainda manda e-mail em texto cru?
@@ -56,6 +73,8 @@ Eu deixo a comunicação da sua TI com a cara da empresa.
 <a href="https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor%21%20Vi%20o%20E-mails%20do%20GLPI%20no%20GitHub%20e%20quero%20saber%20mais."><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/whatsapp.svg" alt="Falar no WhatsApp" height="56"></a>
 <a href="https://heitorfmelo.github.io"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/portfolio.svg" alt="Portfólio 3D" height="56"></a>
 <a href="https://github.com/heitorfmelo"><img src="https://raw.githubusercontent.com/heitorfmelo/heitorfmelo/main/assets/btn/github.svg" alt="Todos os produtos" height="56"></a>
+
+**[💬 Chamar no WhatsApp](https://wa.me/5579998500905?text=Ol%C3%A1%20Heitor%21%20Vi%20o%20E-mails%20do%20GLPI%20no%20GitHub%20e%20quero%20saber%20mais.) · [🌐 Abrir o portfólio 3D](https://heitorfmelo.github.io) · [🧊 Ver todos os produtos](https://github.com/heitorfmelo)**
 
 <sub>© Nexora Team · Heitor Freitas Melo · Case apresentado com dados fictícios. Repositório vitrine: o código-fonte não é público.</sub>
 
