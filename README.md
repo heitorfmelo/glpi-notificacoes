@@ -10,6 +10,17 @@
 
 ---
 
+## 📸 Telas
+
+<table>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_1.jpg" alt="Chamado aberto: confirma o pedido e mostra o que foi descrito" width="100%"><br><sub>Chamado aberto: confirma o pedido e mostra o que foi descrito</sub></td><td width="50%" valign="top"><img src="docs/telas/glpi_2.jpg" alt="Acompanhamento: histórico do que o técnico fez" width="100%"><br><sub>Acompanhamento: histórico do que o técnico fez</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_3.jpg" alt="Observador: avisa quem foi incluído para acompanhar" width="100%"><br><sub>Observador: avisa quem foi incluído para acompanhar</sub></td><td width="50%" valign="top"><img src="docs/telas/glpi_4.jpg" alt="Técnico atribuído: quem cuida do chamado e quando" width="100%"><br><sub>Técnico atribuído: quem cuida do chamado e quando</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_5.jpg" alt="Solução registrada: botão para aprovar ou recusar" width="100%"><br><sub>Solução registrada: botão para aprovar ou recusar</sub></td><td width="50%" valign="top"><img src="docs/telas/glpi_6.jpg" alt="Encerramento: resumo completo do atendimento" width="100%"><br><sub>Encerramento: resumo completo do atendimento</sub></td></tr>
+<tr><td width="50%" valign="top"><img src="docs/telas/glpi_7.jpg" alt="Pesquisa de satisfação em um clique" width="100%"><br><sub>Pesquisa de satisfação em um clique</sub></td></tr>
+</table>
+
+---
+
 ## 🎯 Antes e depois
 
 | | |
@@ -44,6 +55,12 @@
 ## 🛠️ Stack
 
 `HTML de e-mail` • `CSS inline` • `Python` • `JSON` • `GLPI`
+
+---
+
+## ✅ Qualidade
+
+**50 testes automatizados**, revisados em dezembro de 2026. Cada modelo é gerado e conferido, e configurações que quebrariam ou injetariam código no e-mail são barradas.
 
 ---
 
